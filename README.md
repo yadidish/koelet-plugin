@@ -15,13 +15,8 @@
 | `https://mcp.koelet.com/me` | библиотека и ваша учёба — 22 инструментов | один раз, при добавлении (аккаунт koelet.com) |
 | `https://mcp.koelet.com/mcp` | всё в одном | только когда вызван личный инструмент |
 
-- **Claude** (claude.ai, приложения): [добавить с «Моей учёбой»](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=%D0%9A%D0%BE%D1%8D%D0%BB%D0%B5%D1%82&connectorUrl=https%3A%2F%2Fmcp.koelet.com%2Fme) или [только библиотеку](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=%D0%9A%D0%BE%D1%8D%D0%BB%D0%B5%D1%82&connectorUrl=https%3A%2F%2Fmcp.koelet.com%2Flibrary).
-- **ChatGPT**: Plugins → Add → Add custom MCP server. Библиотека — «No authentication», «Моя учёба» — «OAuth».
-- **Gemini**: Customize → Connected Apps → Create custom app, вставьте адрес.
-- **Claude Code**: `claude mcp add --transport http koelet https://mcp.koelet.com/mcp`.
-- **Другой клиент MCP**: Streamable HTTP; для `/me` и `/mcp` — OAuth 2.1 (документ метаданных клиента или динамическая регистрация).
-
-Подробнее: [koelet.com/ai](https://koelet.com/ai).
+Как подключить Коэлет к Claude, ChatGPT, Gemini и другим ассистентам — по шагам на странице
+[koelet.com/ai](https://koelet.com/ai).
 
 ## Сценарии
 
