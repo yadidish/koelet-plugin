@@ -1,10 +1,10 @@
 {
   "name": "koelet",
-  "displayName": "Коэлет — библиотека по иудаизму",
-  "version": "0.2.1",
+  "displayName": "Koelet — Judaism library in Russian",
+  "version": "0.2.2",
   "description": "Russian-language library on Judaism from koelet.com for your AI assistant: answers from articles, lessons, books and rabbis' responsa with a link and the author on every claim, Tanakh with Rashi, the Jewish calendar and your own learning.",
   "author": {
-    "name": "Коэлет",
+    "name": "Koelet",
     "email": "hello@koelet.com",
     "url": "https://koelet.com"
   },
